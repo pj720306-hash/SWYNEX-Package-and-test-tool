@@ -1,0 +1,21 @@
+SWYNEX TASK 04 QUICK START
+
+Python 3.10+
+
+Install editable package:
+  python -m pip install -e .
+
+Run tool:
+  invoice-tool input-invoices.csv
+  python -m invoice_tool input-invoices.csv
+
+Set output files:
+  python -m invoice_tool input-invoices.csv -o validated-invoices.csv -e rejected-invoices.csv
+
+Run automated tests:
+  python -m unittest discover -s tests -v
+
+Show CLI help:
+  invoice-tool --help
+
+The dist/ folder contains the built installable wheel.

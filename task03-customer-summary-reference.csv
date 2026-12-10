@@ -1,0 +1,6 @@
+customer_code,invoice_count,total_quantity,subtotal,tax_amount,invoice_total
+Customer Code 1,32,178,47906.00,5450.14,53356.14
+Customer Code 2,32,215,59406.00,6056.93,65462.93
+Customer Code 3,32,216,56764.00,4918.99,61682.99
+Customer Code 4,32,156,43976.00,3942.89,47918.89
+Customer Code 5,32,197,50767.00,5224.61,55991.61

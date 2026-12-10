@@ -1,0 +1,2 @@
+[console_scripts]
+invoice-tool = invoice_tool.core:main

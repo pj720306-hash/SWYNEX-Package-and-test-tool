@@ -1,0 +1,7 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,Normal input,CLI exits 0; 160 supplied Task 03 invoice rows accepted; 0 rejected,Exit 0; 160 accepted; 0 rejected; output CSVs created,PASS,cli-run.log; validated-invoices.csv; rejected-invoices.csv
+T02,Empty input,Header-only CSV is handled successfully with 0 accepted and 0 rejected,Unit test observed 0 accepted and 0 rejected,PASS,tests/test_invoice_tool.py::test_empty_header_only_input; synthetic-tests/empty-input.csv
+T03,Constraint violation,Zero quantity is rejected and recorded with a reason,Unit test observed 0 accepted and 1 rejected,PASS,tests/test_invoice_tool.py::test_non_positive_quantity_rejected; synthetic-tests/invalid-quantity-input.csv
+T04,Duplicate record,First occurrence of invoice_id accepted; later occurrence rejected,Unit test observed 1 accepted and 1 rejected; duplicate reason recorded,PASS,tests/test_invoice_tool.py::test_duplicate_invoice_id_rejected; synthetic-tests/duplicate-input.csv
+T05,Invalid date,Non-ISO date is rejected,Unit test observed 0 accepted and 1 rejected,PASS,tests/test_invoice_tool.py::test_invalid_date_rejected
+T06,CLI and package,CLI help works; wheel installs in isolated target and module starts,Both CLI help and isolated wheel smoke test succeeded,PASS,tests/test_invoice_tool.py::test_cli_help; package-smoke-test.log; dist/

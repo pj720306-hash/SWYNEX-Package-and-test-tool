@@ -1,0 +1,6 @@
+Command: python -m invoice_tool input-invoices.csv -o validated-invoices.csv -e rejected-invoices.csv
+Input rows: 160
+Accepted rows: 160
+Rejected rows: 0
+Output: validated-invoices.csv
+Rejected-row report: rejected-invoices.csv

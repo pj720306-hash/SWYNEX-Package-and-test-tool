@@ -1,0 +1,12 @@
+SWYNEX Task 04 — Assumptions and decisions
+
+- Use Task 03's invoice working output as Task 04 input; preserve supplied practice-data.csv unchanged.
+- Duplicate key is invoice_id; first valid record wins and later valid occurrences are rejected.
+- Empty header-only CSV is valid and produces empty outputs.
+- Missing input file and missing required columns are reported as errors.
+- Dates use ISO YYYY-MM-DD.
+- quantity is a positive integer; unit_price is finite and non-negative; tax_rate is finite and between 0 and 100.
+- Required fields are never silently filled.
+- Monetary arithmetic uses Decimal and ROUND_HALF_UP to two decimal places.
+- Currency is not specified in source data; no currency symbol is added.
+- Synthetic edge-case inputs are labelled and used only for tests.

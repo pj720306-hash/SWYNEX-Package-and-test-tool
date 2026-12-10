@@ -1,0 +1,17 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "swynex-invoice-tool"
+version = "1.0.0"
+description = "Packaged CSV invoice validation and testing tool"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
+
+[project.scripts]
+invoice-tool = "invoice_tool.core:main"
+
+[tool.setuptools]
+packages = ["invoice_tool"]

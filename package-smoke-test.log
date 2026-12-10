@@ -1,0 +1,3 @@
+Wheel: swynex_invoice_tool-1.0.0-py3-none-any.whl
+Install to isolated target: PASS
+Run python -m invoice_tool --help: PASS
